@@ -1,7 +1,11 @@
 import streamlit as st
 from sqlalchemy import text
 
-
+st.set_page_config(
+    page_title="Melody Brew - Music Cafe",
+    page_icon="☕",
+    layout="centered"
+)
 
 #SQL connect
 conn = st.connection("cafe_db", type="sql")
